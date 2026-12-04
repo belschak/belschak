@@ -2,7 +2,7 @@
 
 I study Finance (MSc) at Nova SBE in Lisbon. Before that I was an audit intern at PwC in Cologne, mostly on IFRS and US GAAP clients.
 
-On the side I build tools with AI coding agents, use them every day, and put the ones that hold up here.
+I'm hooked on anything AI. I'm a Claude Code power user: I build my own tools with AI coding agents, use them every day, and put the ones that hold up here.
 
 A few worth opening:
 
